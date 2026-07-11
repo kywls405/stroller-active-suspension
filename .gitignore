@@ -1,0 +1,15 @@
+# Build and editor output
+build/
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+*.log
+
+# Local experiment data
+data/raw/
+data/private/
+
+# OS files
+Thumbs.db
+.DS_Store
