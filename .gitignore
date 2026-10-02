@@ -5,10 +5,48 @@ build/
 __pycache__/
 *.pyc
 *.log
+2026_Capstone/Debug/
+2026_Capstone/Release/
+*.elf
+*.o
+*.map
+*.d
+*.su
+*.launch
 
-# Local experiment data
+# Local experiment data and runtime state
 data/raw/
 data/private/
+captures/
+web/backend/data/
+web/backend/.venv/
+**/.pytest_cache/
+**/node_modules/
+web/frontend/dist/
+web/frontend/.vite/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Credentials remain local; publish only examples
+.env
+.env.*
+!.env.example
+arduino_secrets.h
+*.pem
+*.key
+*.pfx
+storage_state.json
+.agents/
+.codex/
+.codex-remote-attachments/
+.publication-staging/
+.openai/
+
+# Large editable presentation is not the submission PDF
+*.pptx
 
 # OS files
 Thumbs.db

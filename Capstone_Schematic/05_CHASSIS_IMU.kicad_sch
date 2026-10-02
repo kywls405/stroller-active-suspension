@@ -1,0 +1,74 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "37cd87f2-8bc1-442a-b01a-fab662efa0ea")
+	(paper "A4")
+	(lib_symbols)
+	(no_connect
+		(at 171.45 60.96)
+		(uuid "f6886f92-9e0d-48b5-a36d-b0747bf55cf6")
+	)
+	(wire
+		(pts
+			(xy 77.47 33.02) (xy 72.39 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3544487a-3e15-4f03-a6df-61c30907d085")
+	)
+	(wire
+		(pts
+			(xy 77.47 35.56) (xy 72.39 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e09d9c7d-f10c-4a5a-a61e-a7ffbb125489")
+	)
+	(label "STM32_PA7{slash}SDA"
+		(at 72.39 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2f8697af-5f1d-4525-95b2-47631ea8ca20")
+	)
+	(label "STM32_PA5{slash}SCL"
+		(at 72.39 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "428d03a2-4e74-4bb3-a1a6-cefcf2791240")
+	)
+	(hierarchical_label "STM32_PA7{slash}SDA"
+		(shape output)
+		(at 77.47 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "29626163-2efc-436b-a48a-deabfa8bc217")
+	)
+	(hierarchical_label "STM32_PA5{slash}SCL"
+		(shape output)
+		(at 77.47 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d1e12bbc-7a09-47a4-827a-138a3a645493")
+	)
+)

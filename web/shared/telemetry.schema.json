@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.capstone/telemetry.schema.json",
+  "title": "Stroller telemetry schema v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "schema_version", "device_id", "seq", "arduino_time_us", "stm32_time_us", "system", "chassis", "seat", "motors", "timing", "links"],
+  "properties": {
+    "type": { "const": "stroller_telemetry" },
+    "schema_version": { "const": 1 },
+    "device_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{1,64}$" },
+    "seq": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+    "arduino_time_us": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+    "stm32_time_us": { "type": ["integer", "null"], "minimum": 0, "maximum": 4294967295 },
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "mode", "fault"],
+      "properties": {
+        "state": { "type": ["integer", "null"], "minimum": 0, "maximum": 4 },
+        "mode": { "type": ["integer", "null"], "minimum": 0, "maximum": 2 },
+        "fault": { "type": ["integer", "null"], "minimum": 0, "maximum": 65535 }
+      }
+    },
+    "chassis": { "$ref": "#/$defs/imu" },
+    "seat": { "$ref": "#/$defs/imu" },
+    "motors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["duty", "count", "speed_cps", "target", "error", "enabled", "limit_active"],
+      "properties": {
+        "duty": { "$ref": "#/$defs/number4" },
+        "count": { "$ref": "#/$defs/nullableInteger4" },
+        "speed_cps": { "$ref": "#/$defs/number4" },
+        "target": { "$ref": "#/$defs/nullableInteger4" },
+        "error": { "$ref": "#/$defs/nullableInteger4" },
+        "enabled": { "$ref": "#/$defs/nullableBoolean4" },
+        "limit_active": { "$ref": "#/$defs/nullableBoolean4" }
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["control_period_us", "stm32_tx_drop_count"],
+      "properties": {
+        "control_period_us": { "type": ["integer", "null"], "minimum": 1, "maximum": 65535 },
+        "stm32_tx_drop_count": { "type": ["integer", "null"], "minimum": 0, "maximum": 65535 }
+      }
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stm32_uart_ok", "stm32_packet_age_ms", "stm32_packet_loss", "wifi_rssi_dbm"],
+      "properties": {
+        "stm32_uart_ok": { "type": "boolean" },
+        "stm32_packet_age_ms": { "type": ["number", "null"], "minimum": 0 },
+        "stm32_packet_loss": { "type": ["integer", "null"], "minimum": 0 },
+        "wifi_rssi_dbm": { "type": ["integer", "null"], "minimum": -150, "maximum": 10 }
+      }
+    }
+  },
+  "$defs": {
+    "nullableNumber": { "type": ["number", "null"] },
+    "number3": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/nullableNumber" } },
+    "number4": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "$ref": "#/$defs/nullableNumber" } },
+    "nullableInteger4": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": ["integer", "null"] } },
+    "nullableBoolean4": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": ["boolean", "null"] } },
+    "imu": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["accel_mps2", "gyro_rads", "rpy_deg"],
+      "properties": {
+        "accel_mps2": { "$ref": "#/$defs/number3" },
+        "gyro_rads": { "$ref": "#/$defs/number3" },
+        "rpy_deg": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/number3" }] }
+      }
+    }
+  }
+}

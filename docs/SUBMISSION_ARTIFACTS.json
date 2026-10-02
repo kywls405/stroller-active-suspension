@@ -1,0 +1,21 @@
+{
+  "release": "2026-10-02-final-pd-v8.4",
+  "repository": "https://github.com/kywls405/stroller-active-suspension",
+  "branch": "main",
+  "assets": [
+    {
+      "path": "Display_Video.mp4",
+      "bytes": 25334882,
+      "sha256": "F301CB097B353FF1D8E3154BB4005C4D17CE82E47D1ACBA621431B028075C9A4",
+      "content_modified": false
+    },
+    {
+      "path": "IMU 기반 액티브 서스펜션 유모차의 진동 저감 및 자세 안정화 시스템.pdf",
+      "bytes": 8466801,
+      "sha256": "1D09506F0F2C28E8E3D9D2B86D63FE31FEDAAF84AA09A5C5FFFE7720B200A43B",
+      "content_modified": false
+    }
+  ],
+  "excluded_presentation": "IMU 기반 액티브 서스펜션 유모차의 진동 저감 및 자세 안정화 시스템.pptx",
+  "notes": "Original submission PDF and Display_Video are preserved byte-for-byte. No hardware validation is implied."
+}

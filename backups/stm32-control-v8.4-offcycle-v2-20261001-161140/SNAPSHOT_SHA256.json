@@ -1,0 +1,406 @@
+{
+  "version": "STM32 v8.4 + OFFCYCLE v2",
+  "created_before": "standalone battery-start motor cycle",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "391DB7F42CAF63622F3915AC926E9B636B4ED03216F7A897A0A10DA0433DA134",
+      "bytes": 15920
+    },
+    {
+      "path": "2026_Capstone/.cproject",
+      "sha256": "B52EE1AFBA90A8CF0F0106F1614A4DAC2793F7E8DB98B4D52A5888BB96983EEE",
+      "bytes": 25952
+    },
+    {
+      "path": "2026_Capstone/.project",
+      "sha256": "C4604CB7B0B0C70E7CEB82FAD4C95060BB44432A6CB9A73E582C8C70EC92D9BD",
+      "bytes": 1140
+    },
+    {
+      "path": "2026_Capstone/2026_Capstone.ioc",
+      "sha256": "A5C1C279267FEF435C64C5549FDD562AD54286C570093517B465BB85E2709D59",
+      "bytes": 13225
+    },
+    {
+      "path": "2026_Capstone/STM32F405RGTX_FLASH.ld",
+      "sha256": "45D12189F07AC2A1982795F7ADF132F60EB30C7D59523542BE8671D8995B2CE5",
+      "bytes": 5868
+    },
+    {
+      "path": "2026_Capstone/STM32F405RGTX_RAM.ld",
+      "sha256": "940C47FAD347FF2B0CEF94E57D5340E46F8381F7131C86C8407745B51D4B394A",
+      "bytes": 5859
+    },
+    {
+      "path": "2026_Capstone/Inc/app_config.h",
+      "sha256": "E18153F92585D39AFCBAD280E44A168C93AA0FB0F4FB802E000EC51B7D0F3A99",
+      "bytes": 20883
+    },
+    {
+      "path": "2026_Capstone/Inc/app_main.h",
+      "sha256": "C018E86344C02576D204C7703BD05BF0D954CF68DF5E3A186B292DE014EBB9AB",
+      "bytes": 525
+    },
+    {
+      "path": "2026_Capstone/Inc/app_types.h",
+      "sha256": "2E0316A1069A8317F77C83174BE0F4E396C7CECE5F920064153ADF9E6DD36855",
+      "bytes": 438
+    },
+    {
+      "path": "2026_Capstone/Inc/app_watchdog.h",
+      "sha256": "D56367D9B8C0AD44A968F73F0A6B74955E04BB72B7F1DAC7A7EEBD8A3ECF6767",
+      "bytes": 1412
+    },
+    {
+      "path": "2026_Capstone/Inc/body_pd.h",
+      "sha256": "A38326C8A7BED806994D697FD6990DC64B554A19092FDC51B30E6936AA3A36B8",
+      "bytes": 1160
+    },
+    {
+      "path": "2026_Capstone/Inc/bsp_driver_sd.h",
+      "sha256": "1318FDFE84821C8A65DFDE1465968EA6DDE033AA557BDD6E13E5E967B28D9C35",
+      "bytes": 3296
+    },
+    {
+      "path": "2026_Capstone/Inc/commissioning.h",
+      "sha256": "28D8DFF4FAF836F1A6D7B91C5229A16A45C4126FD2CEA6CDBBBF9DCD889A9EAB",
+      "bytes": 4512
+    },
+    {
+      "path": "2026_Capstone/Inc/control.h",
+      "sha256": "63C5C38C018FF870F0100795595C01BA6712BB3BD595C686581733DEE75AFF91",
+      "bytes": 963
+    },
+    {
+      "path": "2026_Capstone/Inc/debug_cli.h",
+      "sha256": "EB2403F6CF4E0C242D12427F0346ED522062F85068F05DFFC9AFC0A8864B6DBF",
+      "bytes": 204
+    },
+    {
+      "path": "2026_Capstone/Inc/debug_log.h",
+      "sha256": "8FEA81CBFBA33B874B282623460E45D6E9567D070D50EB21615BE2B7976F176E",
+      "bytes": 373
+    },
+    {
+      "path": "2026_Capstone/Inc/dma.h",
+      "sha256": "7CF6F7450A29D26303CBBA5A3CA8C6CB24A02635D6A5BA4D05141FDFC75C4C49",
+      "bytes": 1393
+    },
+    {
+      "path": "2026_Capstone/Inc/encoder.h",
+      "sha256": "426CEE80FE046D063FE57BDEE7BB0A52A6967CB4CD834DB60BA37B871F305C13",
+      "bytes": 2202
+    },
+    {
+      "path": "2026_Capstone/Inc/fatfs.h",
+      "sha256": "97D0A8F9295F623C4F33E34E4C1B3E0AC7204BF9ADBD42D34B98ECA2BB8F5325",
+      "bytes": 1391
+    },
+    {
+      "path": "2026_Capstone/Inc/fault.h",
+      "sha256": "2F2DA344257B4FA48A31B3490915B1634ACAF05FED8E60BF842D8C53AA6872BB",
+      "bytes": 2308
+    },
+    {
+      "path": "2026_Capstone/Inc/ffconf.h",
+      "sha256": "A6B34B80B2B7C9671538F27C71400E0A7DE383457321B38633E5D0E49D89AB1A",
+      "bytes": 12209
+    },
+    {
+      "path": "2026_Capstone/Inc/gpio.h",
+      "sha256": "E2D62F964A0B7F238384ED6A20A181D09DF9647240A268DC547ACF5B35099F74",
+      "bytes": 1313
+    },
+    {
+      "path": "2026_Capstone/Inc/icm20948.h",
+      "sha256": "7BFD8F177D1719AA0F6D73318D839110656B2764ADB946AB0C1E28630C3CC81F",
+      "bytes": 143
+    },
+    {
+      "path": "2026_Capstone/Inc/imu_shadow.h",
+      "sha256": "BB983D83326458D60BD71093D4CA1A089149C80F2180343E24D0649D06BDDB01",
+      "bytes": 2576
+    },
+    {
+      "path": "2026_Capstone/Inc/lsm6dso.h",
+      "sha256": "A3B28EE19E13A7997F9FBD721922523B33EDBF8C1A2515C82F6F8094CFECFF5A",
+      "bytes": 764
+    },
+    {
+      "path": "2026_Capstone/Inc/main.h",
+      "sha256": "257F9910862725B075F590507461B21236E3A0E138C09FF8EC019E1A57FDCE41",
+      "bytes": 4614
+    },
+    {
+      "path": "2026_Capstone/Inc/motor.h",
+      "sha256": "5EB32E3E3FD3CBCAB85405891CD6CC3A0340366FE496BA13B98E572428D1AD16",
+      "bytes": 5770
+    },
+    {
+      "path": "2026_Capstone/Inc/mpu6050.h",
+      "sha256": "EE55B9E2D60AE979944DFB199B2C084722982D47F754ADCB976385D9FF0C0C5F",
+      "bytes": 512
+    },
+    {
+      "path": "2026_Capstone/Inc/pid.h",
+      "sha256": "B356ED215CE905ACBF52D6CD527524A1DCC81F7F235A7405115344E5884C0C19",
+      "bytes": 650
+    },
+    {
+      "path": "2026_Capstone/Inc/sd_diskio.h",
+      "sha256": "020F370C23B29F44A41711582AA5B86DB7500870F32B6D0768C711C8FE01BDA7",
+      "bytes": 1614
+    },
+    {
+      "path": "2026_Capstone/Inc/sd_logger.h",
+      "sha256": "3E0EF6E3A684F221FEE80F752D56091EC7D2E7E7D21E6926F6DEC59C707F1DC8",
+      "bytes": 349
+    },
+    {
+      "path": "2026_Capstone/Inc/sdio.h",
+      "sha256": "0BDADDB21D3B2065647CA83A7DE116C7CE666199A9B876FEAEBA324D761FE1AC",
+      "bytes": 1350
+    },
+    {
+      "path": "2026_Capstone/Inc/spi.h",
+      "sha256": "7EE08A1F7B3C518B8F1A33E73EE2D18830C1336BE9341E774E73F137984491D8",
+      "bytes": 1345
+    },
+    {
+      "path": "2026_Capstone/Inc/stm32f4xx_hal_conf.h",
+      "sha256": "CA5CCE3BA5EAD2546212ACC55E13F0E335786F8A4E9E1C5FE8B2194F52585295",
+      "bytes": 20026
+    },
+    {
+      "path": "2026_Capstone/Inc/stm32f4xx_it.h",
+      "sha256": "9C2B360104A581AA4524E5CF012FDE0B39210E3DBB66F4DC60E316B17010F24A",
+      "bytes": 2058
+    },
+    {
+      "path": "2026_Capstone/Inc/tim.h",
+      "sha256": "84629A0CBB00A5A2030845670F815D19EB0D9CECB5FAF1B7BF5090BE3EC4B08A",
+      "bytes": 1891
+    },
+    {
+      "path": "2026_Capstone/Inc/uno_uart_protocol.h",
+      "sha256": "CBAEEB00061F5AF289865464F863B3FF8A2D29809FC9ADB401812E9B1185184E",
+      "bytes": 1803
+    },
+    {
+      "path": "2026_Capstone/Inc/uno_uart.h",
+      "sha256": "23CD042E15687AC3A4CAC54387C006484577C1C33DEC868B81BA3C050E8BF901",
+      "bytes": 1093
+    },
+    {
+      "path": "2026_Capstone/Inc/usart.h",
+      "sha256": "621957B3D9CFFEC01C51A3AA86E741D6BF1AB21678F19935F5322CAA6F2D3E8F",
+      "bytes": 1434
+    },
+    {
+      "path": "2026_Capstone/Src/app_callbacks.c",
+      "sha256": "68DECF47FB6F7AFA1869EA24A8BBE91CA3B6F0EF3D89E41F92E9420759CBED8F",
+      "bytes": 843
+    },
+    {
+      "path": "2026_Capstone/Src/app_main.c",
+      "sha256": "738DA7335683FC0D25A5F67B5F2B97FB564A2AE20E782A1285EE8BC6397A3EAA",
+      "bytes": 36517
+    },
+    {
+      "path": "2026_Capstone/Src/body_pd.c",
+      "sha256": "24BFF89D4DD874C275785EB6741838F0C9EAB348D2CE60AE5C39A80546E129C3",
+      "bytes": 7349
+    },
+    {
+      "path": "2026_Capstone/Src/bsp_driver_sd.c",
+      "sha256": "1394DA9158DBA9AD1FC9CD49D12F5C7E0C9B2689DEC746BAF44AEF5C02FAB0FE",
+      "bytes": 9526
+    },
+    {
+      "path": "2026_Capstone/Src/commissioning.c",
+      "sha256": "F9E22B23EDFE9D54FFEAC6B30F34D36383F2415D461B1533B71058CB4536EE4D",
+      "bytes": 104425
+    },
+    {
+      "path": "2026_Capstone/Src/control.c",
+      "sha256": "F45355FE22FBA6820404E5BE212E5C0DFE946855E401436868E168500937820B",
+      "bytes": 17634
+    },
+    {
+      "path": "2026_Capstone/Src/debug_cli.c",
+      "sha256": "4A8C1AF251DA1FD831A1D06E286EE625CE704011D92ED88E279EB63E4E041E9D",
+      "bytes": 13742
+    },
+    {
+      "path": "2026_Capstone/Src/debug_log.c",
+      "sha256": "421E8C741E01A8BF54CE8786F3B6D78D43BD65C42F1264D66084057BCFD02668",
+      "bytes": 3138
+    },
+    {
+      "path": "2026_Capstone/Src/dma.c",
+      "sha256": "6E446F9D5DF2940A0384ECB610731041D04354E3688E247CFAB5072C2DEA2BF8",
+      "bytes": 1601
+    },
+    {
+      "path": "2026_Capstone/Src/encoder.c",
+      "sha256": "1D63B906B30B0A85F3DAB6455CE3103C786B6E42F3EFE3DA9D1971A255BFC8EE",
+      "bytes": 13632
+    },
+    {
+      "path": "2026_Capstone/Src/fatfs.c",
+      "sha256": "12605169BED679D240C49F6E342E41A9C283B54D570D0EB696B27633B5326AC6",
+      "bytes": 1501
+    },
+    {
+      "path": "2026_Capstone/Src/fault.c",
+      "sha256": "26A95F31B731D947A1C3FEB84F5820A1BA64695E179240C78BB16864DF42D6EE",
+      "bytes": 786
+    },
+    {
+      "path": "2026_Capstone/Src/gpio.c",
+      "sha256": "3534D54C3D5AB01CF22FA42DFC8842952F38E69FF75B93C4E4685BA2B9A13E73",
+      "bytes": 3030
+    },
+    {
+      "path": "2026_Capstone/Src/icm20948.c",
+      "sha256": "71525A53A6503E4E615D3A1337F6468FA9ADC1690CD406521045B67702D13C19",
+      "bytes": 12067
+    },
+    {
+      "path": "2026_Capstone/Src/imu_shadow.c",
+      "sha256": "37E35E6BA85FD8092B03B5A1D04B8C97B516E5F7693E440DA9C3E15C6A1FE68D",
+      "bytes": 17197
+    },
+    {
+      "path": "2026_Capstone/Src/lsm6dso.c",
+      "sha256": "1BC19C1E304647E302E524345E8199306969C2018C2FCAE377ED07229C8EBD39",
+      "bytes": 7930
+    },
+    {
+      "path": "2026_Capstone/Src/main.c",
+      "sha256": "16FBF1729556315420E3A71E666A8320DC40C87278535EDC4C45BDDCE4577F75",
+      "bytes": 6119
+    },
+    {
+      "path": "2026_Capstone/Src/motor.c",
+      "sha256": "F621B17D09EB54CCC354D81956C4AD666028870CE70994D354BBBB0FDE349A7E",
+      "bytes": 49078
+    },
+    {
+      "path": "2026_Capstone/Src/pid.c",
+      "sha256": "634FBA50604BC64648472CA8AF00217B13924FA6DA3B8A3DBEB10A9CE69B5500",
+      "bytes": 2288
+    },
+    {
+      "path": "2026_Capstone/Src/sd_diskio.c",
+      "sha256": "792645700767FB5AF67DC3D1F2688CFBB234196EEF0BEFB948660EC69526604A",
+      "bytes": 6982
+    },
+    {
+      "path": "2026_Capstone/Src/sd_logger.c",
+      "sha256": "6ABD4A59715727A844CD265515D790335A3336BA60BF5AE6518111A27DE37A6A",
+      "bytes": 5770
+    },
+    {
+      "path": "2026_Capstone/Src/sdio.c",
+      "sha256": "A7ED03BA3BEC4C2F6E92168B5F8C8A2C7CC7090D553B848451C9D2229DDE23C8",
+      "bytes": 3596
+    },
+    {
+      "path": "2026_Capstone/Src/spi.c",
+      "sha256": "66DC6D592DA49FB1A054BEFD3A044ACDC6BC434969EF0504E1BFD001B4891BC8",
+      "bytes": 3272
+    },
+    {
+      "path": "2026_Capstone/Src/stm32f4xx_hal_msp.c",
+      "sha256": "3217D99DC7006DC46AC384717641FE84386F05FC71DB0A3340FA0EAE810BC1B7",
+      "bytes": 2229
+    },
+    {
+      "path": "2026_Capstone/Src/stm32f4xx_it.c",
+      "sha256": "FD990FEF574D87BE88DEAEF7C421D693F951BE24AA22AA991CF2C76E8FE6FD9B",
+      "bytes": 6966
+    },
+    {
+      "path": "2026_Capstone/Src/syscalls.c",
+      "sha256": "B993EBB4F882E8BE21CEC8D95983655A0CAF4F0EB11348F20F6371F5A5031717",
+      "bytes": 2847
+    },
+    {
+      "path": "2026_Capstone/Src/sysmem.c",
+      "sha256": "C41145817CC20ABD8881C38851745D6E509E5F8C44A5179B125D108E51D1D432",
+      "bytes": 2726
+    },
+    {
+      "path": "2026_Capstone/Src/system_stm32f4xx.c",
+      "sha256": "A31929EAB936AC98DB060C18917118ACF79DC96E1F03ED4B57D614535DD06D70",
+      "bytes": 26695
+    },
+    {
+      "path": "2026_Capstone/Src/tim.c",
+      "sha256": "CCA58C6EACA47555EAFC758CD0E09F797D6F04C5ACDB9E03F93FDA4CA6608132",
+      "bytes": 25799
+    },
+    {
+      "path": "2026_Capstone/Src/uno_uart.c",
+      "sha256": "3208A7AA5AA5C8BDA92DC9AFCCA21FB24A4CFDDA98846BE0475578618F974672",
+      "bytes": 14309
+    },
+    {
+      "path": "2026_Capstone/Src/usart.c",
+      "sha256": "7FFA623AC34B096A6546D0865766D4E5BE0C8377EF713EE0603593420CC5F862",
+      "bytes": 6378
+    },
+    {
+      "path": "2026_Capstone/Startup/startup_stm32f405rgtx.s",
+      "sha256": "C26C40EA8A4C27E4A7900E1D29BDFD6CDF6B46FBF4CBEBAD116A478803BBCB8E",
+      "bytes": 22523
+    },
+    {
+      "path": "docs/PROJECT_INVENTORY.md",
+      "sha256": "4EFB769A898B8579EC9FBFA86617E1A83C9CFDF03FCCDD944343CA42D5895234",
+      "bytes": 16642
+    },
+    {
+      "path": "docs/STM32_COMMISSIONING.md",
+      "sha256": "AA47018EE1FE7DE5FBE8BDFFFAD93A2519649CDC4E4879308D11B9E65BCA54B5",
+      "bytes": 75387
+    },
+    {
+      "path": "tools/test_app_watchdog.c",
+      "sha256": "A894302E2A08CFE849BBBCC09A88D85B2040FDE082B528F74899949F4FEE4268",
+      "bytes": 1718
+    },
+    {
+      "path": "tools/test_body_pd.c",
+      "sha256": "BE970605729856B8D5A130636EDD19AE5384C5D20CA6E675734FF7B4BF0B1A32",
+      "bytes": 10622
+    },
+    {
+      "path": "tools/test_imu_shadow.c",
+      "sha256": "92F6E563B53D68752EF9987DE52B33C6C3CC70B90DC46E069C43C061D63CF022",
+      "bytes": 8958
+    },
+    {
+      "path": "tools/test_motor_response.c",
+      "sha256": "20A68BB2F7F54314B80A9899073EC226E44039C45EC9178563E33452B3982B12",
+      "bytes": 34118
+    },
+    {
+      "path": "tools/test_response_commands.c",
+      "sha256": "DDB79C0DCE6BD9C07E38A75FB75397656B577986F43757ADF6C989BBC843A059",
+      "bytes": 44571
+    },
+    {
+      "path": "tools/test_uno_autonomy.c",
+      "sha256": "9B6D419D7443D435A0C4929E65C2F449526379AE14841AE032D6DD1A6A950DDF",
+      "bytes": 5944
+    },
+    {
+      "path": "tools/test_v8_protection_source.py",
+      "sha256": "11DA864C19D9ADDC0847A7FA4D43A2DC26679208456D5D4F63ACB00AEC721385",
+      "bytes": 11703
+    }
+  ]
+}

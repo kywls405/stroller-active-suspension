@@ -1,0 +1,36 @@
+{
+  "type": "stroller_telemetry",
+  "schema_version": 1,
+  "device_id": "stroller-01",
+  "seq": 1250,
+  "arduino_time_us": 15200000,
+  "stm32_time_us": 15198400,
+  "system": { "state": 3, "mode": 0, "fault": 0 },
+  "chassis": {
+    "accel_mps2": [0.12, -0.05, 9.74],
+    "gyro_rads": [0.01, -0.02, 0.0],
+    "rpy_deg": null
+  },
+  "seat": {
+    "accel_mps2": [0.08, -0.03, 9.76],
+    "gyro_rads": [0.0, -0.01, 0.0],
+    "rpy_deg": [0.6, -0.4, 2.8]
+  },
+  "motors": {
+    "duty": [0.12, 0.1, -0.08, -0.09],
+    "count": [1210, 1194, -840, -828],
+    "speed_cps": [53.0, 51.0, -39.0, -40.0],
+    "target": [1250, 1250, -800, -800],
+    "error": [40, 56, 40, 28],
+    "enabled": [true, true, true, true],
+    "limit_active": [false, false, false, false]
+  },
+  "timing": { "control_period_us": 2000, "stm32_tx_drop_count": 0 },
+  "links": {
+    "stm32_uart_ok": true,
+    "stm32_packet_age_ms": 2,
+    "stm32_packet_loss": 0,
+    "wifi_rssi_dbm": -47
+  }
+}
+

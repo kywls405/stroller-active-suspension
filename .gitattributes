@@ -6,3 +6,7 @@
 *.ino text eol=lf
 *.m text eol=lf
 *.csv text eol=lf
+*.pdf binary
+*.mp4 binary
+# Archived SHA-256 files must retain their original bytes, including CRLF.
+/backups/stm32-control-v8.4-offcycle-v2-20261001-161140/** -text
